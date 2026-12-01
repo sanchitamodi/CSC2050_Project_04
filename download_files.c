@@ -75,7 +75,7 @@ int main(int argc, char *argv[]){
     //assign command line arguments to variables
     char *filename = argv[1]; //filename w downloads
     int max_p = (int)strtol(argv[2], NULL, 10); //max # of processes
-    if(max_p < 0){
+    if(max_p < 1){ //exit if max_p is negative or non-numeric
         printf("ERROR; the max processes must be a positive integer");
         return -1;
     }
